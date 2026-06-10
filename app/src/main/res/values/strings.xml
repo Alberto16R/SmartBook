@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">SmartBooks</string>
+
+    <!-- Generic -->
+    <string name="loading">Cargando…</string>
+    <string name="retry">Reintentar</string>
+    <string name="error_unknown">Error desconocido</string>
+    <string name="error_connection">Error de conexión</string>
+    <string name="all_fields_required">Todos los campos son obligatorios</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="search">Buscar</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_placeholder">Correo electrónico</string>
+    <string name="password_placeholder">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="logging_in">Iniciando…</string>
+    <string name="login_success">Bienvenido</string>
+    <string name="invalid_credentials">Credenciales inválidas</string>
+    <string name="show_password">Mostrar contraseña</string>
+    <string name="hide_password">Ocultar contraseña</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="quick_actions">Acciones Rápidas</string>
+    <string name="general_metrics">Métricas Generales</string>
+    <string name="recent_sales_today">Ventas Recientes (Hoy)</string>
+    <string name="no_sales_today">No hay ventas registradas hoy</string>
+    <string name="metric_books">Libros</string>
+    <string name="metric_clients">Clientes</string>
+    <string name="metric_sales_month">Ventas Mes</string>
+    <string name="metric_total_month">Total Mes</string>
+    <string name="action_sell">Vender</string>
+    <string name="action_add_book">+ Libro</string>
+    <string name="loading_dashboard">Cargando datos…</string>
+    <string name="receipt_label">Recibo: %1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_users">Usuarios</string>
+    <string name="nav_sales">Ventas</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_books">Libros</string>
+    <string name="nav_clients">Clientes</string>
+    <string name="nav_more">Más</string>
+    <string name="nav_inventory">Inventario</string>
+    <string name="nav_income">Ingresos</string>
+    <string name="nav_lots">Lotes</string>
+
+    <!-- Users -->
+    <string name="users_management">Gestión de Usuarios</string>
+    <string name="refresh">Refrescar</string>
+    <string name="add_user">Agregar Usuario</string>
+    <string name="loading_users">Cargando usuarios…</string>
+    <string name="no_users">No hay usuarios registrados</string>
+    <string name="user_active">Activo</string>
+    <string name="user_inactive">Inactivo</string>
+    <string name="edit_user">Editar Usuario</string>
+    <string name="new_user">Nuevo Usuario</string>
+    <string name="identification">Identificación</string>
+    <string name="names">Nombres</string>
+    <string name="email">Email</string>
+    <string name="user_role">Rol de Usuario</string>
+    <string name="admin">Administrador</string>
+    <string name="seller">Vendedor</string>
+    <string name="error_email_yopmail">Para usuarios, solo se permite @yopmail.com</string>
+    <string name="user_management_title">Gestión de Usuarios</string>
+
+    <!-- Clients -->
+    <string name="clients_management">Gestión de Clientes</string>
+    <string name="add_client">Agregar Cliente</string>
+    <string name="edit_client">Editar Cliente</string>
+    <string name="new_client">Nuevo Cliente</string>
+    <string name="phone">Celular</string>
+    <string name="birth_date">Fecha de Nacimiento</string>
+    <string name="loading_clients">Cargando clientes…</string>
+    <string name="no_clients">No hay clientes registrados</string>
+    <string name="client_id_label">Identificación Cliente</string>
+    <string name="error_invalid_email">Ingresa un correo válido</string>
+    <string name="label_id_prefix">ID: %1$s</string>
+    <string name="label_cel_prefix">Cel: %1$s</string>
+    <string name="placeholder_date_format">YYYY-MM-DD</string>
+
+    <!-- Books -->
+    <string name="books_management">Gestión de Libros</string>
+    <string name="add_book">Agregar Libro</string>
+    <string name="edit_book">Editar Libro</string>
+    <string name="new_book">Nuevo Libro</string>
+    <string name="book_name">Nombre del Libro</string>
+    <string name="level">Nivel</string>
+    <string name="edition">Edición</string>
+    <string name="type">Tipo</string>
+    <string name="stock">Stock</string>
+    <string name="purchase_value">Valor Compra</string>
+    <string name="sale_value">Valor Venta</string>
+    <string name="lote">Lote</string>
+    <string name="loading_books">Cargando libros…</string>
+    <string name="no_books">No hay libros registrados</string>
+    <string name="lote_placeholder">YYYY1 o YYYY2</string>
+    <string name="select_book">Seleccionar Libro</string>
+    <string name="select_lot">Seleccionar Lote Registrado</string>
+    <string name="no_lots_error">No hay lotes. Crea uno primero.</string>
+    <string name="error_loading_lots">Error al cargar. Toca para reintentar</string>
+    <string name="loading_lots">Cargando lotes…</string>
+    <string name="lote_format_error">Debes seleccionar un lote existente. Formato: YYYY1 o YYYY2</string>
+    <string name="initial_inventory_details">Detalles de Inventario Inicial</string>
+    <string name="label_students_book">Student\'s Book</string>
+    <string name="label_workbook">Workbook</string>
+    <string name="label_stock_total">Stock: %1$d</string>
+
+    <!-- Sales -->
+    <string name="sales_management">Gestión de Ventas</string>
+    <string name="new_sale">Nueva Venta</string>
+    <string name="receipt_number">Número Comprobante</string>
+    <string name="observations">Observaciones</string>
+    <string name="add_item">Agregar Item</string>
+    <string name="total">Total</string>
+    <string name="loading_sales">Cargando ventas…</string>
+    <string name="no_sales">No hay ventas registradas</string>
+    <string name="sale_items">Items de Venta</string>
+    <string name="add_label">Agregar</string>
+    <string name="book_added">Libro añadido</string>
+    <string name="already_in_list">Ya en la lista</string>
+    <string name="search_book_to_sell">Buscar libro para vender…</string>
+    <string name="no_books_added">No hay libros añadidos</string>
+    <string name="label_total_venta">TOTAL VENTA</string>
+    <string name="label_unit_price_suffix">%1$s c/u</string>
+
+    <!-- Inventory -->
+    <string name="inventory_management">Inventario</string>
+    <string name="available_stock">Stock Disponible</string>
+    <string name="sold_stock">Stock Vendido</string>
+    <string name="loading_inventory">Cargando inventario…</string>
+    <string name="no_inventory">No hay datos de inventario</string>
+    <string name="filter_by_lot">Filtrar por lote (Ej: 20261)</string>
+    <string name="label_lote_prefix">Lote: %1$s</string>
+
+    <!-- Income -->
+    <string name="income_management">Ingresos de Mercancía</string>
+    <string name="new_income">Nuevo Ingreso</string>
+    <string name="units">Unidades</string>
+    <string name="loading_income">Cargando ingresos…</string>
+    <string name="no_income">No hay ingresos registrados</string>
+    <string name="date">Fecha</string>
+    <string name="label_cant_prefix">Cant: %1$d</string>
+    <string name="label_costo_compra">COSTO COMPRA</string>
+    <string name="label_valor_venta">VALOR VENTA</string>
+    <string name="label_libro">Libro</string>
+    <string name="label_income_record">Registro de Ingreso</string>
+
+    <!-- Profile -->
+    <string name="my_profile">Mi Perfil</string>
+    <string name="loading_profile">Cargando información…</string>
+    <string name="full_name">Nombre Completo</string>
+    <string name="system_permissions">Permisos del Sistema</string>
+    <string name="account_settings">Ajustes de Cuenta</string>
+    <string name="change_password">Cambiar Contraseña</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="logout">Cerrar Sesión</string>
+</resources>
